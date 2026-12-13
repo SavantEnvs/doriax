@@ -1,0 +1,11 @@
+project: savantenvs/doriax
+target: doriax-sdat
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doriax-sdat/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_shader_sdat
+    libfuzzer: true
+    timeout: 10

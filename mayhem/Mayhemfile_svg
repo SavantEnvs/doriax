@@ -1,0 +1,11 @@
+project: savantenvs/doriax
+target: doriax-svg
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doriax-svg/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_texture_svg
+    libfuzzer: true
+    timeout: 10

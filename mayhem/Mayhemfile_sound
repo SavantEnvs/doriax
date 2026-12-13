@@ -1,0 +1,11 @@
+project: savantenvs/doriax
+target: doriax-sound
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doriax-sound/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_sound_wav
+    libfuzzer: true
+    timeout: 10

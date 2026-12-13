@@ -1,0 +1,9 @@
+# Build context for mayhem/Dockerfile: the full repo incl. .git (the grader uses the history),
+# minus local build output. build.sh recreates everything under mayhem/build/.
+build/
+**/build/
+*.o
+*.a
+**/__pycache__/
+.DS_Store
+*.swp
